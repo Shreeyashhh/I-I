@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ink & Imagination | Custom Canvas Art & Doodles by Urvesh & Anish</title>
+  <meta name="description"
+    content="Pune-based custom doodle & canvas art creators Urvesh and Anish. Handcrafted custom doodles, canvas designs, and framed artwork starting at just ₹199. Custom designs for gifts, bedrooms, gaming setups, and more!">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Poppins:wght@300;400;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Floating Ink Splatter Canvas / Interaction Layer -->
+  <div id="splatter-container"></div>
+
+  <!-- Custom Cursor Trail -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="logo-container">
+      <span class="logo-text">INK <span class="logo-amp">&</span> IMAGINATION</span>
+    </div>
+    <nav class="nav">
+      <a href="#about" class="nav-link">The Duo</a>
+      <a href="#gallery" class="nav-link">Doodles</a>
+      <a href="#calculator" class="nav-link">Price Calculator</a>
+      <a href="#process" class="nav-link">How It Works</a>
+    </nav>
+    <a href="#calculator" class="cta-button nav-cta">Order Custom Art</a>
+    <button class="mobile-menu-btn" aria-label="Toggle Menu">
+      <span class="menu-line"></span>
+      <span class="menu-line"></span>
+      <span class="menu-line"></span>
+    </button>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-nav">
+    <a href="#about" class="mobile-link">The Duo</a>
+    <a href="#gallery" class="mobile-link">Doodles</a>
+    <a href="#calculator" class="mobile-link">Price Calculator</a>
+    <a href="#process" class="mobile-link">How It Works</a>
+    <a href="#calculator" class="cta-button mobile-cta">Order Custom Art</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <!-- Floating Background Doodles (SVG or Emojis) -->
+    <div class="floating-doodle doodle-1">🎨</div>
+    <div class="floating-doodle doodle-2">✨</div>
+    <div class="floating-doodle doodle-3">🖍️</div>
+    <div class="floating-doodle doodle-4">🚀</div>
+    <div class="floating-doodle doodle-5">🔥</div>
+    <div class="floating-doodle doodle-6">⚡</div>
+
+    <div class="hero-content container">
+      <div class="hero-badge reveal">PUNE'S CRAZIEST DOODLE DUO 📍</div>
+      <h1 class="hero-title reveal">
+        YOUR <span class="highlight-pink">IMAGINATION.</span><br>
+        OUR <span class="highlight-blue">INK.</span>
+      </h1>
+      <p class="hero-subtitle reveal">
+        Urvesh & Anish turn your wildest ideas into crazy custom canvas designs, handmade doodles, and vibrant framed
+        artwork! Fully customizable, starting from just <strong>₹199</strong>.
+      </p>
+      <div class="hero-ctas reveal">
+        <a href="#gallery" class="hero-btn primary-btn">Explore Artworks</a>
+        <a href="#calculator" class="hero-btn secondary-btn">Customize Yours ➔</a>
+      </div>
+    </div>
+
+    <!-- Banner Splash Card -->
+    <div class="hero-cards-container container reveal">
+      <div class="hero-banner-card">
+        <div class="card-tag tag-pink">Custom Doodles</div>
+        <div class="card-tag tag-yellow">Canvas Art</div>
+        <div class="card-tag tag-cyan">Framed Artwork</div>
+        <div class="hero-doodle-banner">
+          <img src="images/artwork_3.jpeg" alt="Sansa Dog custom doodle artwork" class="banner-img-1">
+          <img src="images/artwork_1.jpeg" alt="Momo and Mowgli cats custom doodle artwork" class="banner-img-2">
+          <img src="images/artwork_4.jpeg" alt="Anish colorful name framed artwork" class="banner-img-3">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About the Duo -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Meet the Wizards 🧙‍♂️</h2>
+        <p class="section-subtitle">The creative minds behind the canvas</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Urvesh's Card -->
+        <div class="about-card urvesh-card reveal">
+          <div class="card-avatar-box">
+            <span class="avatar-emoji">✍️</span>
+          </div>
+          <h3 class="member-name">Urvesh</h3>
+          <div class="member-role">Artist & Co-Founder</div>
+          <p class="member-bio">
+            The creative mind behind the studio, Urvesh specializes in custom canvases, intricate doodle illustrations,
+            and unique cartoon-inspired artwork. Every piece is handcrafted from scratch, turning ideas into meaningful
+            works of art with exceptional attention to detail
+          </p>
+          <div class="member-hobby">Favorite Tool: Fine Liners & Paint Pens 🖋️</div>
+        </div>
+
+        <!-- Anish's Card -->
+        <div class="about-card anish-card reveal">
+          <div class="card-avatar-box">
+            <span class="avatar-emoji">🎨</span>
+          </div>
+          <h3 class="member-name">Anish</h3>
+          <div class="member-role">Artist & Co-Founder</div>
+          <p class="member-bio">
+            While creativity drives the studio, Anish ensures everything runs seamlessly behind the scenes. From
+            managing client relationships and business operations to coordinating projects and planning growth, he keeps
+            the creative vision organized and the business moving forward.
+          </p>
+          <div class="member-hobby">Favorite Motto: Great art deserves great execution. 🚀</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section id="process" class="process-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">The Masterplan 💡</h2>
+        <p class="section-subtitle">How we transform your thoughts into tangibles</p>
+      </div>
+
+      <div class="process-steps">
+        <!-- Step 1 -->
+        <div class="process-card reveal">
+          <div class="step-num">01</div>
+          <div class="step-icon">💡</div>
+          <h3 class="step-title">Your Idea</h3>
+          <p class="step-desc">Share your theme, pet photos, favorite characters, or names with us. There's no idea too
+            crazy!</p>
+        </div>
+        <!-- Connector -->
+        <div class="process-arrow">➔</div>
+        <!-- Step 2 -->
+        <div class="process-card reveal">
+          <div class="step-num">02</div>
+          <div class="step-icon">✏️</div>
+          <h3 class="step-title">Our Sketch</h3>
+          <p class="step-desc">We draw a digital concept sketch and share it with you. We modify it until you absolutely
+            love the design.</p>
+        </div>
+        <!-- Connector -->
+        <div class="process-arrow">➔</div>
+        <!-- Step 3 -->
+        <div class="process-card reveal">
+          <div class="step-num">03</div>
+          <div class="step-icon">🖼️</div>
+          <h3 class="step-title">Your Artwork</h3>
+          <p class="step-desc">We transfer the sketch to canvas, fill it with vibrant professional inks, pack it safely,
+            and ship it to you!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / Gallery -->
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">The Art Vault 📂</h2>
+        <p class="section-subtitle">Handmade doodles & vibrant paintings created with pure love</p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="gallery-filters reveal">
+        <button class="filter-btn active" data-filter="all">All Artworks</button>
+        <button class="filter-btn" data-filter="canvas">Canvas Art</button>
+        <button class="filter-btn" data-filter="framed">Framed Artwork</button>
+        <button class="filter-btn" data-filter="doodle">Custom Doodles</button>
+      </div>
+
+      <!-- Masonry Grid -->
+      <div class="gallery-grid reveal">
+        <!-- Artwork 1 (Canvas/Doodle) -->
+        <div class="gallery-item" data-category="canvas doodle">
+          <div class="artwork-card">
+            <div class="artwork-img-wrapper">
+              <img src="images/artwork_1.jpeg" alt="Doodle Canvas Art - Cats Momo and Mowgli" loading="lazy">
+            </div>
+            <div class="artwork-info">
+              <h4 class="artwork-title">Momo & Mowgli</h4>
+              <span class="artwork-tag tag-cyan">8x8" Canvas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artwork 2 (Canvas) -->
+        <div class="gallery-item" data-category="canvas">
+          <div class="artwork-card">
+            <div class="artwork-img-wrapper">
+              <img src="images/artwork_2.jpeg" alt="Doodle Canvas Art - Colorful characters" loading="lazy">
+            </div>
+            <div class="artwork-info">
+              <h4 class="artwork-title">Monster Party</h4>
+              <span class="artwork-tag tag-pink">8x8" Canvas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artwork 3 (Doodle/Canvas) -->
+        <div class="gallery-item" data-category="canvas doodle">
+          <div class="artwork-card">
+            <div class="artwork-img-wrapper">
+              <img src="images/artwork_3.jpeg" alt="Doodle Canvas Art - Sansa Dog portrait" loading="lazy">
+            </div>
+            <div class="artwork-info">
+              <h4 class="artwork-title">Sansa the Pup</h4>
+              <span class="artwork-tag tag-yellow">6x6" Canvas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artwork 4 (Framed) -->
+        <div class="gallery-item" data-category="framed">
+          <div class="artwork-card">
+            <div class="artwork-img-wrapper">
+              <img src="images/artwork_4.jpeg" alt="Framed Artwork - Name doodle Anish" loading="lazy">
+            </div>
+            <div class="artwork-info">
+              <h4 class="artwork-title">Name Frame: Anish</h4>
+              <span class="artwork-tag tag-pink">A4 Framed Art</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artwork 5 (Doodle) -->
+        <div class="gallery-item" data-category="doodle">
+          <div class="artwork-card">
+            <div class="artwork-img-wrapper">
+              <img src="images/artwork_5.jpeg" alt="Custom doodle sticker style artwork" loading="lazy">
+            </div>
+            <div class="artwork-info">
+              <h4 class="artwork-title">Stickered Up</h4>
+              <span class="artwork-tag tag-cyan">Doodle Art</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artwork 6 (Canvas) -->
+        <div class="gallery-item" data-category="canvas">
+          <div class="artwork-card">
+            <div class="artwork-img-wrapper">
+              <img src="images/artwork_6.jpeg" alt="Vibrant character painting canvas" loading="lazy">
+            </div>
+            <div class="artwork-info">
+              <h4 class="artwork-title">Spirited Vibe</h4>
+              <span class="artwork-tag tag-yellow">8x8" Canvas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artwork 7 (Framed/Doodle) -->
+        <div class="gallery-item" data-category="framed doodle">
+          <div class="artwork-card">
+            <div class="artwork-img-wrapper">
+              <img src="images/artwork_7.jpeg" alt="Framed cartoon illustration" loading="lazy">
+            </div>
+            <div class="artwork-info">
+              <h4 class="artwork-title">Neon Odyssey</h4>
+              <span class="artwork-tag tag-pink">A4 Framed Art</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artwork 8 (Canvas) -->
+        <div class="gallery-item" data-category="canvas">
+          <div class="artwork-card">
+            <div class="artwork-img-wrapper">
+              <img src="images/artwork_8.jpeg" alt="Playful character custom canvas" loading="lazy">
+            </div>
+            <div class="artwork-info">
+              <h4 class="artwork-title">Retro Toon</h4>
+              <span class="artwork-tag tag-cyan">6x6" Canvas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artwork 9 (Canvas/Doodle) -->
+        <div class="gallery-item" data-category="canvas doodle">
+          <div class="artwork-card">
+            <div class="artwork-img-wrapper">
+              <img src="images/artwork_9.jpeg" alt="Custom cartoon collage canvas" loading="lazy">
+            </div>
+            <div class="artwork-info">
+              <h4 class="artwork-title">Hyper Doodle Collage</h4>
+              <span class="artwork-tag tag-yellow">8x8" Canvas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artwork 10 (Framed) -->
+        <div class="gallery-item" data-category="framed">
+          <div class="artwork-card">
+            <div class="artwork-img-wrapper">
+              <img src="images/artwork_10.jpeg" alt="Framed cartoon print/drawing" loading="lazy">
+            </div>
+            <div class="artwork-info">
+              <h4 class="artwork-title">Dreamscape Frame</h4>
+              <span class="artwork-tag tag-pink">A4 Framed Art</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artwork 11 (Doodle) -->
+        <div class="gallery-item" data-category="doodle">
+          <div class="artwork-card">
+            <div class="artwork-img-wrapper">
+              <img src="images/artwork_11.jpeg" alt="Detailed line work doodle sketch" loading="lazy">
+            </div>
+            <div class="artwork-info">
+              <h4 class="artwork-title">Urban Chaos</h4>
+              <span class="artwork-tag tag-cyan">Doodle Art</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fullscreen Modal / Lightbox -->
+  <div class="lightbox-modal">
+    <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+    <button class="lightbox-prev" aria-label="Previous artwork">&#10094;</button>
+    <div class="lightbox-content">
+      <img src="" alt="Enlarged Artwork" class="lightbox-img">
+      <div class="lightbox-info">
+        <h3 class="lightbox-title">Artwork Title</h3>
+        <p class="lightbox-size">Size Details</p>
+      </div>
+    </div>
+    <button class="lightbox-next" aria-label="Next artwork">&#10095;</button>
+  </div>
+
+  <!-- Interactive Pricing Calculator & Customizer -->
+  <section id="calculator" class="calc-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Craft Your Doodle 🛠️</h2>
+        <p class="section-subtitle">Select your specs and calculate your custom order pricing instantly!</p>
+      </div>
+
+      <div class="calc-container reveal">
+        <!-- Interactive Form -->
+        <div class="calc-form">
+          <!-- Size Selector -->
+          <div class="form-group">
+            <label class="form-label">1. Choose Canvas / Frame Size</label>
+            <div class="size-options-grid">
+              <div class="size-option active" data-price="199" data-size="6x6 Inches Canvas"
+                data-start-img="images/artwork_3.jpeg">
+                <div class="option-icon">📐</div>
+                <div class="option-title">6x6 Inches</div>
+                <div class="option-subtitle">Canvas Art</div>
+                <div class="option-price">₹199</div>
+              </div>
+              <div class="size-option" data-price="299" data-size="8x8 Inches Canvas"
+                data-start-img="images/artwork_1.jpeg">
+                <div class="option-icon">🖼️</div>
+                <div class="option-title">8x8 Inches</div>
+                <div class="option-subtitle">Canvas Art</div>
+                <div class="option-price">₹299</div>
+              </div>
+              <div class="size-option" data-price="699" data-size="A4 Framed Artwork"
+                data-start-img="images/artwork_4.jpeg">
+                <div class="option-icon">✨</div>
+                <div class="option-title">A4 Size</div>
+                <div class="option-subtitle">Framed Artwork</div>
+                <div class="option-price">₹699</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Theme Input -->
+          <div class="form-group">
+            <label for="calc-theme" class="form-label">2. Describe Your Theme / Idea</label>
+            <input type="text" id="calc-theme" placeholder="e.g. Cat playing games, Marvel characters, Sansa the dog"
+              class="calc-input">
+          </div>
+
+          <!-- Name/Text Input -->
+          <div class="form-group">
+            <label for="calc-text" class="form-label">3. Add Custom Name / Text (Optional)</label>
+            <input type="text" id="calc-text" placeholder="e.g. 'ANISH', 'MOMO & MOWGLI', 'HAPPY BIRTHDAY'"
+              class="calc-input">
+          </div>
+
+          <!-- Addons / Color Mode -->
+          <div class="form-group">
+            <label class="form-label">4. Select Style</label>
+            <div class="style-select-row">
+              <label class="style-radio-label">
+                <input type="radio" name="style" value="colorful" checked>
+                <span class="style-radio-btn">🌈 Bright Cartoon Colors</span>
+              </label>
+              <label class="style-radio-label">
+                <input type="radio" name="style" value="mono">
+                <span class="style-radio-btn">🖤 Black & White Ink</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Live Receipt Card -->
+        <div class="calc-receipt">
+          <div class="receipt-header">
+            <h3>ORDER DETAIL</h3>
+            <span class="receipt-status">LIVE PRICE</span>
+          </div>
+          <div class="receipt-body">
+            <div class="receipt-line">
+              <span id="receipt-size-label">6x6 Inches Canvas</span>
+              <span id="receipt-size-price">₹199</span>
+            </div>
+            <div class="receipt-line">
+              <span>Theme:</span>
+              <span id="receipt-theme-val" class="text-truncate">Custom Doodle</span>
+            </div>
+            <div class="receipt-line">
+              <span>Custom Text:</span>
+              <span id="receipt-text-val" class="text-truncate">None</span>
+            </div>
+            <div class="receipt-line">
+              <span>Style Preference:</span>
+              <span id="receipt-style-val">Bright Cartoon Colors</span>
+            </div>
+            <div class="receipt-divider"></div>
+            <div class="receipt-total-line">
+              <span>Grand Total</span>
+              <span id="receipt-total-price">₹199</span>
+            </div>
+          </div>
+          <div class="receipt-actions">
+            <!-- Contact buttons to the duo -->
+            <button class="cta-button send-whatsapp-btn" id="btn-whatsapp-urvesh">
+              <span>Order via Urvesh 💬</span>
+            </button>
+            <button class="cta-button send-whatsapp-btn btn-secondary-receipt" id="btn-whatsapp-anish">
+              <span>Order via Anish 💬</span>
+            </button>
+          </div>
+          <p class="whatsapp-note">Clicking will open WhatsApp with your prefilled specifications!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Perfect For / Use Cases -->
+  <section class="perfect-for-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Perfect For... 🎁</h2>
+        <p class="section-subtitle">Spread joy, customize your space, or level up your room vibes!</p>
+      </div>
+
+      <div class="perfect-grid">
+        <div class="perfect-card card-pink reveal">
+          <div class="perfect-icon">🎁</div>
+          <h3 class="perfect-title">Gifts</h3>
+          <p class="perfect-desc">Surprise your besties or family with custom doodles of their favorite pets, names, or
+            hobbies!</p>
+        </div>
+        <div class="perfect-card card-yellow reveal">
+          <div class="perfect-icon">🛏️</div>
+          <h3 class="perfect-title">Bedrooms</h3>
+          <p class="perfect-desc">Add a dash of playful color and personality to your walls with custom canvas sketches.
+          </p>
+        </div>
+        <div class="perfect-card card-cyan reveal">
+          <div class="perfect-icon">🎮</div>
+          <h3 class="perfect-title">Gaming Setups</h3>
+          <p class="perfect-desc">Level up your game room with cool pop-culture themes, Neon vibes, and custom framed
+            toons.</p>
+        </div>
+        <div class="perfect-card card-pink reveal">
+          <div class="perfect-icon">💼</div>
+          <h3 class="perfect-title">Offices</h3>
+          <p class="perfect-desc">Stand out from boring workspace walls and motivate yourself with custom-made desk art.
+          </p>
+        </div>
+        <div class="perfect-card card-yellow reveal">
+          <div class="perfect-icon">🏡</div>
+          <h3 class="perfect-title">Home Décor</h3>
+          <p class="perfect-desc">Ditch mass-produced prints and enjoy premium, hand-drawn art signed by Urvesh & Anish!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Customer Love 💕</h2>
+        <p class="section-subtitle">Doodles that brought smiles across Pune and beyond</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-sticker sticker-1 reveal">
+          <p class="test-quote">"Ordered a 6x6 dog doodle of my pup Sansa! The details are absolutely adorable, and
+            Urvesh captured her goofy look perfectly!"</p>
+          <div class="test-author">— Riya S., Pune</div>
+        </div>
+        <div class="testimonial-sticker sticker-2 reveal">
+          <p class="test-quote">"I got a name canvas for my gaming setup. Urvesh's acrylic coloring looks vibrant under
+            my RGB lights. Highly recommended!"</p>
+          <div class="test-author">— Amit K., PCMC</div>
+        </div>
+        <div class="testimonial-sticker sticker-3 reveal">
+          <p class="test-quote">"The process was super smooth. Urvesh and Anish sent me sketches at every stage. Will
+            definitely buy again!"</p>
+          <div class="test-author">— Priya D., Kothrud</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>INK & IMAGINATION</h2>
+          <p class="footer-tagline">Your Imagination. Our Ink.</p>
+          <p class="footer-location">📍 Handcrafted in Pune, India</p>
+        </div>
+        <div class="footer-contact">
+          <h3>Ping the Duo Directly</h3>
+          <div class="contact-links-grid">
+            <a href="https://wa.me/917776846121" class="contact-link-card pink-link" target="_blank">
+              <span class="contact-icon">💬</span>
+              <span class="contact-name">Chat Urvesh: +91 77768 46121</span>
+            </a>
+            <a href="https://wa.me/919307473896" class="contact-link-card cyan-link" target="_blank">
+              <span class="contact-icon">💬</span>
+              <span class="contact-name">Chat Anish: +91 93074 73896</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ink & Imagination. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
